@@ -21,6 +21,7 @@ Use when Waqar shares a PACScribe Figma page link plus a Word (.docx) content fi
 8. Images: real clinical photos only, relevant to the exact text, varied compositions, bright cool-blue grade, full-bleed, no readable patient data or vendor logos. Figma AI generate_image returns illustrations – do not use it for photos. Reuse real photos from other pages of the PACScribe file (search large IMAGE fills, preview, pick), or ask Waqar for photos. Mark temporary ones "placeholder – replace".
 9. Fix heights: grow rows whose text overflows; resize the fixed-height outer page frame to the inner auto-layout height.
 10. Verify with one full-page screenshot: no clipping, no placeholders, no dark/odd images, every visible word exists in the doc.
+10b. Mobile frame (402): repeat steps 3–9 on the mobile page. Match text by content, edit instance text in place, update FAQ through the Question/Answer component properties, add new feature cards by cloning an existing card, and turn long repeated sets into a swipe carousel cloned from the page's existing carousel. Flag (don't fix) any section order that differs from the doc.
 11. Report briefly: what changed, what was new, every design decision I made, and anything needing Waqar's input (images, CTA rule conflicts).
 12. End of task: add new learnings to "claude/PACScribe Working Rules.md" and propose an update to this skill.
 
